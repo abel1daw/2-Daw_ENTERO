@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina estatica</title>
+    <link rel="stylesheet" href="../css/css.css">
+</head>
+<body>
+    <header>
+        <h1>Desarrollo de aplicaciones web Abel<h1>
+        <nav id="navegador">
+            <a href="../index.html#texto">Inicio</a>
+            <label>|</label>
+            <a href="../index.html#pie">Pie de pagina</a>
+            <label>|</label>
+            <a href="#ErForm">Formulario</a>
+        </nav>
+    </header>
+    <main>
+        <div id="ErForm">
+            <form action="">
+                <div class="apartadoForm">
+                    <label for="nombre" class="salto">Nombre:</label>
+                    <input type="text" name="nombreForm" id="nombreForm" placeholder="Paco">
+                </div>
+                <div class="apartadoForm">
+                    <label for="password"class="salto">Contraseña:</label>
+                    <input type="password" name="contraseForm" id="contraseForm" placeholder="Melano">
+                </div>
+                <div class="apartadoForm">
+                    <label for="email"class="salto">Email:</label>
+                    <input type="email" name="emailForm" id="emailForm" placeholder="pacomelano@gmail.com">
+                </div>
+                <div class="apartadoForm"> 
+                    <label for="telefono"class="salto">Telefono:</label>
+                    <input type="number" name="telefonoForm" id="telefonoForm">
+                </div>
+                <div>
+                    <label for="humano"class="salto">Eres humano:</label>
+                    <input type="radio" id="siHumano" name="fruta" value="manzana" >
+                    <label for="siHumano">SI</label>
+                    <input type="radio" id="banana" name="fruta" value="banana">
+                    <label for="niHumano">NO</label><br>
+                </div>
+                <div class="apartadoForm">
+                    <label for="nombre"class="salto">Opiniones:</label>
+                    <textarea name="Opiniones" id="textoOpinion" placeholder="Dame tu opinion"></textarea>
+                </div>
+                <div id="botonForm">
+                    <button>Enviar</button>
+                </div>
+            </form>
+        </div>
+    </main>
+    <footer id="pie">
+        <p>Abel Gómez López</p>
+        &copy;
+    </footer>
+</body>
+</html>

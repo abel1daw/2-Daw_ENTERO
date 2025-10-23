@@ -1,0 +1,62 @@
+{
+  "workshops": [
+    {
+      "id": 1,
+      "title": "Introducción a JavaScript",
+      "startDate": "2025-02-01",
+      "duration": 4,
+      "categoryId": 1
+    },
+    {
+      "id": 2,
+      "title": "Técnicas de Diseño UX/UI",
+      "startDate": "2025-02-15",
+      "duration": 6,
+      "categoryId": 2
+    },
+    {
+      "id": 3,
+      "title": "Bases de Datos SQL",
+      "startDate": "2025-03-01",
+      "duration": 8,
+      "categoryId": 3
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Desarrollo Web"
+    },
+    {
+      "id": 2,
+      "name": "Diseño"
+    },
+    {
+      "id": 3,
+      "name": "Base de Datos"
+    },
+    {
+      "id": 4,
+      "name": "DevOps"
+    },
+    {
+      "id": 5,
+      "name": "Ciberseguridad"
+    }
+  ],
+  "attendees": [
+    {
+      "id": 1,
+      "name": "Carlos García",
+      "phone": "600123456",
+      "workshopId": 1
+    },
+    {
+      "id": 2,
+      "name": "Laura Pérez",
+      "phone": "610654321",
+      "workshopId": 2
+    }
+  ]
+}
+
